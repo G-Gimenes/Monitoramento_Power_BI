@@ -18,7 +18,7 @@ A solução foi projetada para garantir **monitoramento confiável**, **alertas 
   - Em andamento
 - ❌ Registro da **última mensagem de erro**
 - 🚫 Exclusão automática do **Usage Metrics Report**
-- 🗄️ Persistência dos dados em **Oracle**
+- 🗄️ Persistência dos dados em **Oracle** outros bancos tambem podem ser utilizados
 - 📡 Integração com **Zabbix** para alertas
 - 📈 Possibilidade de visualização via **Streamlit**
 - ⏱️ Execução automática via **AIFlow (agendamentos e triggers)**
@@ -73,7 +73,7 @@ Power BI REST API
 
 ## Estrutura da Tabela Oracle
 
-Tabela: `MON_FRIALTO.F_MON_REFRESH_BI`
+Tabela: `Seu nome de preferencia`
 
 | Campo         | Tipo        | Descrição |
 |--------------|------------|-----------|
@@ -99,16 +99,6 @@ O fluxo é configurado no **AIFlow** para:
 - Triggers automáticos
 - Reexecução em caso de falha
 - Centralização de logs
-
----
-
-## Segurança ⚠️
-> **Importante:**  
-Nunca versionar credenciais sensíveis.
-Utilize variáveis de ambiente ou secrets do AIFlow para:
-- CLIENT_SECRET
-- PASSWORD
-- ORACLE_PASS
 
 ---
 
