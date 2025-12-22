@@ -101,6 +101,8 @@ O fluxo é configurado no **AIFlow** para:
 - Centralização de logs
 
 ---
+##Preview painel de monitoramento:
+<img width="1929" height="865" alt="{B8DA3327-C628-4448-A382-5799F5148F3D}" src="https://github.com/user-attachments/assets/731c9f4f-d464-4ff5-9c95-c29de1224f9d" />
 
 ## Status do Projeto
 ✅ Em produção  
